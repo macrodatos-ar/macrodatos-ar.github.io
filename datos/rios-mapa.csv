@@ -1,48 +1,48 @@
 Puerto,Río,Provincia,Latitud,Longitud,Nivel,Altura (m),Alerta (m),Evacuación (m),Fecha
-Puerto Pilcomayo,Paraguay,"Clorinda, Formosa",-25.367,-57.65,Pasó el nivel de evacuación,9.64,5.35,6,29/12/2026
-Formosa,Paraguay,Formosa,-26.183,-58.183,Pasó el nivel de evacuación,10.55,7.8,8.3,29/12/2026
-Puerto Bermejo,Paraguay,Chaco,-26.926,-58.506,Pasó el nivel de evacuación,8.64,6.5,7,29/12/2026
-Puerto Iguazú,Paraná,Misiones,-25.583,-54.567,Pasó el nivel de evacuación,28.3,25,28,29/12/2026
-Ituzaingó,Paraná,Corrientes,-27.583,-56.7,Pasó el nivel de evacuación,4.5,3.5,4,29/12/2026
-Itatí,Paraná,Corrientes,-27.267,-58.244,Pasó el nivel de evacuación,8.99,6.8,7.5,29/12/2026
-Paso de la Patria,Paraná,Corrientes,-27.333,-58.583,Pasó el nivel de evacuación,8.87,6.5,7,29/12/2026
-Corrientes,Paraná,Corrientes,-27.464,-58.839,Pasó el nivel de evacuación,8.31,6.5,7,29/12/2026
-Barranqueras,Paraná,"Resistencia, Chaco",-27.483,-58.933,Pasó el nivel de evacuación,8.06,6,6.5,29/12/2026
-Empedrado,Paraná,Corrientes,-27.954,-58.819,Pasó el nivel de evacuación,6.86,6.5,6.7,29/12/2026
-Bella Vista,Paraná,Corrientes,-28.518,-59.059,Pasó el nivel de evacuación,7.17,6,6.4,29/12/2026
-Goya,Paraná,Corrientes,-29.144,-59.273,Pasó el nivel de evacuación,6.68,5.2,5.7,29/12/2026
-Reconquista,Riacho San Jerónimo,Santa Fe,-29.238,-59.581,Pasó el nivel de evacuación,6.36,5.1,5.3,29/12/2026
-Esquina,Paraná,Corrientes,-30.019,-59.537,Pasó el nivel de evacuación,5.99,5,5.4,29/12/2026
-La Paz,Paraná,Entre Ríos,-30.734,-59.638,Pasó el nivel de evacuación,6.4,5.8,6.15,29/12/2026
-Hernandarias,Paraná,Entre Ríos,-31.227,-59.992,Pasó el nivel de evacuación,6.49,5.5,6,29/12/2026
-Paraná,Paraná,Entre Ríos,-31.718,-60.523,Pasó el nivel de evacuación,5.71,4.7,5,29/12/2026
-Santa Fe,Paraná,Santa Fe,-31.651,-60.7,Pasó el nivel de evacuación,5.82,5.3,5.7,29/12/2026
-Diamante,Paraná,Entre Ríos,-32.072,-60.643,Pasó el nivel de evacuación,5.82,5.3,5.5,29/12/2026
-Colón,Uruguay,Entre Ríos,-32.233,-58.117,Pasó el nivel de evacuación,8.23,7.1,7.9,29/12/2026
-Concepción del Uruguay,Uruguay,Entre Ríos,-32.483,-58.233,Pasó el nivel de evacuación,6.58,5.3,6.3,29/12/2026
-Gualeguaychú,Río Gualeguaychú,Entre Ríos,-33.014,-58.504,Pasó el nivel de evacuación,3.86,3.5,3.8,29/12/2026
-Itá Ibaté,Paraná,Corrientes,-27.423,-57.333,En alerta,7.02,7,7.5,29/12/2026
-Victoria,Riacho Victoria,Entre Ríos,-32.656,-60.22,En alerta,5.36,4.6,5.9,29/12/2026
-San Lorenzo,Paraná,Santa Fe,-32.734,-60.726,En alerta,5.48,5.2,5.7,29/12/2026
-Rosario,Paraná,Santa Fe,-32.943,-60.631,En alerta,5.09,5,5.25,29/12/2026
-Villa Constitución,Paraná,Santa Fe,-33.235,-60.309,En alerta,4.29,4,4.5,29/12/2026
-Ramallo,Paraná,Buenos Aires,-33.478,-59.996,En alerta,3.69,3.5,4,29/12/2026
-Baradero,Río Baradero,Buenos Aires,-33.801,-59.496,En alerta,2.93,2.7,3.1,29/12/2026
-Ibicuy,Paraná Ibicuy,Entre Ríos,-33.762,-59.18,En alerta,2,2,2.3,29/12/2026
-Villa Paranacito,Arroyo La Tinta,Entre Ríos,-33.7,-58.65,En alerta,2.5,2.3,2.6,29/12/2026
-Concordia,Uruguay,Entre Ríos,-31.4,-58.017,En alerta,12.2,11,12.5,29/12/2026
-Recreo,Salado,Santa Fe,-31.491,-60.781,En alerta,4.83,4.7,,29/12/2026
-Santo Tomé (Santa Fe),Salado,Santa Fe,-31.668,-60.752,En alerta,5.86,4.7,,29/12/2026
-Eldorado,Paraná,Misiones,-26.383,-54.7,Debajo del alerta,20.3,23,25,29/12/2026
-Posadas,Paraná,Misiones,-27.367,-55.883,Debajo del alerta,10.22,11,12,29/12/2026
-Santa Elena,Paraná,Entre Ríos,-30.95,-59.783,Debajo del alerta,6.38,6.9,7.25,29/12/2026
-San Nicolás,Paraná,Buenos Aires,-33.342,-60.19,Debajo del alerta,4,4.2,5,29/12/2026
-San Pedro,Paraná,Buenos Aires,-33.675,-59.65,Debajo del alerta,3.17,3.4,3.6,29/12/2026
-Zárate,Paraná de las Palmas,Buenos Aires,-34.099,-59.011,Debajo del alerta,1.6,2,2.2,29/12/2026
-San Javier,Uruguay,Misiones,-27.883,-55.133,Debajo del alerta,2.46,8,10,29/12/2026
-Santo Tomé (Corrientes),Uruguay,Corrientes,-28.55,-56.033,Debajo del alerta,4.62,11.5,12.5,29/12/2026
-Alvear,Uruguay,Corrientes,-29.1,-56.55,Debajo del alerta,6.05,9.5,11,29/12/2026
-Paso de los Libres,Uruguay,Corrientes,-29.717,-57.083,Debajo del alerta,5.9,7.5,8.5,29/12/2026
-Monte Caseros,Uruguay,Corrientes,-30.25,-57.633,Debajo del alerta,6.22,7.5,8.5,29/12/2026
-Tostado,Salado,Santa Fe,-29.275,-61.744,Debajo del alerta,3.69,4,,29/12/2026
-San Justo,Salado,Santa Fe,-30.744,-60.624,Debajo del alerta,8.73,9,,29/12/2026
+Puerto Pilcomayo,Paraguay,"Clorinda, Formosa",-25.367,-57.65,Pasó el nivel de evacuación,9.68,5.35,6,30/12/2026
+Formosa,Paraguay,Formosa,-26.183,-58.183,Pasó el nivel de evacuación,10.68,7.8,8.3,30/12/2026
+Puerto Bermejo,Paraguay,Chaco,-26.926,-58.506,Pasó el nivel de evacuación,8.78,6.5,7,30/12/2026
+Ituzaingó,Paraná,Corrientes,-27.583,-56.7,Pasó el nivel de evacuación,4.34,3.5,4,30/12/2026
+Itatí,Paraná,Corrientes,-27.267,-58.244,Pasó el nivel de evacuación,8.96,6.8,7.5,30/12/2026
+Paso de la Patria,Paraná,Corrientes,-27.333,-58.583,Pasó el nivel de evacuación,8.86,6.5,7,30/12/2026
+Corrientes,Paraná,Corrientes,-27.464,-58.839,Pasó el nivel de evacuación,8.36,6.5,7,30/12/2026
+Barranqueras,Paraná,"Resistencia, Chaco",-27.483,-58.933,Pasó el nivel de evacuación,8.1,6,6.5,30/12/2026
+Empedrado,Paraná,Corrientes,-27.954,-58.819,Pasó el nivel de evacuación,6.88,6.5,6.7,30/12/2026
+Bella Vista,Paraná,Corrientes,-28.518,-59.059,Pasó el nivel de evacuación,7.2,6,6.4,30/12/2026
+Goya,Paraná,Corrientes,-29.144,-59.273,Pasó el nivel de evacuación,6.72,5.2,5.7,30/12/2026
+Reconquista,Riacho San Jerónimo,Santa Fe,-29.238,-59.581,Pasó el nivel de evacuación,6.42,5.1,5.3,30/12/2026
+Esquina,Paraná,Corrientes,-30.019,-59.537,Pasó el nivel de evacuación,6.03,5,5.4,30/12/2026
+La Paz,Paraná,Entre Ríos,-30.734,-59.638,Pasó el nivel de evacuación,6.43,5.8,6.15,30/12/2026
+Hernandarias,Paraná,Entre Ríos,-31.227,-59.992,Pasó el nivel de evacuación,6.6,5.5,6,30/12/2026
+Paraná,Paraná,Entre Ríos,-31.718,-60.523,Pasó el nivel de evacuación,5.81,4.7,5,30/12/2026
+Santa Fe,Paraná,Santa Fe,-31.651,-60.7,Pasó el nivel de evacuación,5.91,5.3,5.7,30/12/2026
+Diamante,Paraná,Entre Ríos,-32.072,-60.643,Pasó el nivel de evacuación,5.85,5.3,5.5,30/12/2026
+Colón,Uruguay,Entre Ríos,-32.233,-58.117,Pasó el nivel de evacuación,8.19,7.1,7.9,30/12/2026
+Concepción del Uruguay,Uruguay,Entre Ríos,-32.483,-58.233,Pasó el nivel de evacuación,6.6,5.3,6.3,30/12/2026
+Gualeguaychú,Río Gualeguaychú,Entre Ríos,-33.014,-58.504,Pasó el nivel de evacuación,3.96,3.5,3.8,30/12/2026
+Puerto Iguazú,Paraná,Misiones,-25.583,-54.567,En alerta,27.8,25,28,30/12/2026
+Victoria,Riacho Victoria,Entre Ríos,-32.656,-60.22,En alerta,5.4,4.6,5.9,30/12/2026
+San Lorenzo,Paraná,Santa Fe,-32.734,-60.726,En alerta,5.52,5.2,5.7,30/12/2026
+Rosario,Paraná,Santa Fe,-32.943,-60.631,En alerta,5.11,5,5.25,30/12/2026
+Villa Constitución,Paraná,Santa Fe,-33.235,-60.309,En alerta,4.34,4,4.5,30/12/2026
+Ramallo,Paraná,Buenos Aires,-33.478,-59.996,En alerta,3.71,3.5,4,30/12/2026
+Baradero,Río Baradero,Buenos Aires,-33.801,-59.496,En alerta,3,2.7,3.1,30/12/2026
+Ibicuy,Paraná Ibicuy,Entre Ríos,-33.762,-59.18,En alerta,2,2,2.3,30/12/2026
+Villa Paranacito,Arroyo La Tinta,Entre Ríos,-33.7,-58.65,En alerta,2.4,2.3,2.6,30/12/2026
+Concordia,Uruguay,Entre Ríos,-31.4,-58.017,En alerta,12.1,11,12.5,30/12/2026
+San Justo,Salado,Santa Fe,-30.744,-60.624,En alerta,9.2,9,,30/12/2026
+Recreo,Salado,Santa Fe,-31.491,-60.781,En alerta,4.73,4.7,,30/12/2026
+Santo Tomé (Santa Fe),Salado,Santa Fe,-31.668,-60.752,En alerta,5.97,4.7,,30/12/2026
+Eldorado,Paraná,Misiones,-26.383,-54.7,Debajo del alerta,20,23,25,30/12/2026
+Posadas,Paraná,Misiones,-27.367,-55.883,Debajo del alerta,10.19,11,12,30/12/2026
+Itá Ibaté,Paraná,Corrientes,-27.423,-57.333,Debajo del alerta,6.85,7,7.5,30/12/2026
+Santa Elena,Paraná,Entre Ríos,-30.95,-59.783,Debajo del alerta,6.53,6.9,7.25,30/12/2026
+San Nicolás,Paraná,Buenos Aires,-33.342,-60.19,Debajo del alerta,4.03,4.2,5,30/12/2026
+San Pedro,Paraná,Buenos Aires,-33.675,-59.65,Debajo del alerta,3.16,3.4,3.6,30/12/2026
+Zárate,Paraná de las Palmas,Buenos Aires,-34.099,-59.011,Debajo del alerta,1.34,2,2.2,30/12/2026
+San Javier,Uruguay,Misiones,-27.883,-55.133,Debajo del alerta,2.68,8,10,30/12/2026
+Santo Tomé (Corrientes),Uruguay,Corrientes,-28.55,-56.033,Debajo del alerta,4.64,11.5,12.5,30/12/2026
+Alvear,Uruguay,Corrientes,-29.1,-56.55,Debajo del alerta,5.9,9.5,11,30/12/2026
+Paso de los Libres,Uruguay,Corrientes,-29.717,-57.083,Debajo del alerta,5.77,7.5,8.5,30/12/2026
+Monte Caseros,Uruguay,Corrientes,-30.25,-57.633,Debajo del alerta,5.94,7.5,8.5,30/12/2026
+Tostado,Salado,Santa Fe,-29.275,-61.744,Debajo del alerta,3.7,4,,30/12/2026
